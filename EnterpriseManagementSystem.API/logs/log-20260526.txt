@@ -1,0 +1,272 @@
+2026-05-26 15:41:01.569 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-05-26 15:41:01.680 +05:30 [DBG] Hosting starting
+2026-05-26 15:41:01.752 +05:30 [INF] User profile is available. Using 'C:\Users\Manoj\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-26 15:41:01.769 +05:30 [DBG] Reading data from file 'C:\Users\Manoj\AppData\Local\ASP.NET\DataProtection-Keys\key-bcec7ad6-1c08-43c6-a5da-1724d23bc5cb.xml'.
+2026-05-26 15:41:01.812 +05:30 [DBG] Found key {bcec7ad6-1c08-43c6-a5da-1724d23bc5cb}.
+2026-05-26 15:41:01.830 +05:30 [DBG] Considering key {bcec7ad6-1c08-43c6-a5da-1724d23bc5cb} with expiration date 2026-07-19 07:18:26Z as default key.
+2026-05-26 15:41:01.838 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-05-26 15:41:01.849 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-05-26 15:41:01.855 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-05-26 15:41:01.868 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-05-26 15:41:01.875 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-05-26 15:41:01.882 +05:30 [DBG] Using key {bcec7ad6-1c08-43c6-a5da-1724d23bc5cb} as the default key.
+2026-05-26 15:41:01.888 +05:30 [DBG] Key ring with default key {bcec7ad6-1c08-43c6-a5da-1724d23bc5cb} was loaded during application startup.
+2026-05-26 15:41:01.902 +05:30 [DBG] Middleware loaded
+2026-05-26 15:41:01.910 +05:30 [DBG] Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (16545 B).
+2026-05-26 15:41:01.916 +05:30 [DBG] Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+2026-05-26 15:41:02.104 +05:30 [DBG] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+2026-05-26 15:41:02.296 +05:30 [INF] Now listening on: https://localhost:7265
+2026-05-26 15:41:02.323 +05:30 [INF] Now listening on: http://localhost:5120
+2026-05-26 15:41:02.377 +05:30 [DBG] Loaded hosting startup assembly EnterpriseManagementSystem.API
+2026-05-26 15:41:02.409 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-05-26 15:41:02.465 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-05-26 15:41:02.522 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-05-26 15:41:02.627 +05:30 [DBG] Connection id "0HNLR1SBNTCLA" received FIN.
+2026-05-26 15:41:02.673 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-26 15:41:02.731 +05:30 [INF] Hosting environment: Development
+2026-05-26 15:41:02.733 +05:30 [INF] Content root path: C:\Users\Manoj\source\repos\EnterpriseManagementSystem\EnterpriseManagementSystem.API
+2026-05-26 15:41:02.735 +05:30 [DBG] Hosting started
+2026-05-26 15:41:02.738 +05:30 [DBG] Connection id "0HNLR1SBNTCLA" accepted.
+2026-05-26 15:41:02.743 +05:30 [DBG] Connection id "0HNLR1SBNTCLA" started.
+2026-05-26 15:41:02.787 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-05-26 15:41:02.891 +05:30 [DBG] Connection id "0HNLR1SBNTCLA" stopped.
+2026-05-26 15:41:02.912 +05:30 [DBG] Connection id "0HNLR1SBNTCLA" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-05-26 15:41:03.115 +05:30 [DBG] Connection id "0HNLR1SBNTCLB" accepted.
+2026-05-26 15:41:03.148 +05:30 [DBG] Connection id "0HNLR1SBNTCLB" started.
+2026-05-26 15:41:03.260 +05:30 [DBG] Connection 0HNLR1SBNTCLB established using the following protocol: "Tls13"
+2026-05-26 15:41:03.686 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7265/swagger/index.html - null null
+2026-05-26 15:41:03.991 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-05-26 15:41:04.061 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-05-26 15:41:04.065 +05:30 [DBG] Request did not match any endpoints
+2026-05-26 15:41:04.255 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-05-26 15:41:04.262 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2026-05-26 15:41:04.310 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 232.8953 ms
+2026-05-26 15:41:04.320 +05:30 [DBG] Connection id "0HNLR1SBNTCLC" accepted.
+2026-05-26 15:41:04.323 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2026-05-26 15:41:04.328 +05:30 [DBG] Connection id "0HNLR1SBNTCLC" started.
+2026-05-26 15:41:04.331 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2026-05-26 15:41:04.354 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7265/swagger/index.html - 200 null text/html;charset=utf-8 701.1074ms
+2026-05-26 15:41:04.355 +05:30 [DBG] Connection id "0HNLR1SBNTCLB" received FIN.
+2026-05-26 15:41:04.373 +05:30 [DBG] Connection 0HNLR1SBNTCLC established using the following protocol: "Tls13"
+2026-05-26 15:41:04.392 +05:30 [DBG] The connection queue processing loop for 0HNLR1SBNTCLB completed.
+2026-05-26 15:41:04.395 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7265/_vs/browserLink - null null
+2026-05-26 15:41:04.395 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7265/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-26 15:41:04.410 +05:30 [DBG] Connection id "0HNLR1SBNTCLB" is closed. The last processed stream ID was 1.
+2026-05-26 15:41:04.454 +05:30 [DBG] Connection id "0HNLR1SBNTCLB" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-05-26 15:41:04.459 +05:30 [DBG] Script injected: /_framework/aspnetcore-browser-refresh.js
+2026-05-26 15:41:04.467 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7265/_framework/aspnetcore-browser-refresh.js - 200 16545 application/javascript; charset=utf-8 72.4261ms
+2026-05-26 15:41:04.468 +05:30 [DBG] Connection id "0HNLR1SBNTCLB" stopped.
+2026-05-26 15:41:04.536 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7265/_vs/browserLink - 200 null text/javascript; charset=UTF-8 141.6492ms
+2026-05-26 15:41:04.642 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7265/swagger/v1/swagger.json - null null
+2026-05-26 15:41:04.655 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-05-26 15:41:04.659 +05:30 [DBG] Request did not match any endpoints
+2026-05-26 15:41:04.696 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 33.8343 ms
+2026-05-26 15:41:04.704 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7265/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 62.2649ms
+2026-05-26 15:41:05.054 +05:30 [DBG] Connection id "0HNLR1SBNTCLC" received FIN.
+2026-05-26 15:41:05.059 +05:30 [DBG] Connection id "0HNLR1SBNTCLC" is closed. The last processed stream ID was 5.
+2026-05-26 15:41:05.063 +05:30 [DBG] The connection queue processing loop for 0HNLR1SBNTCLC completed.
+2026-05-26 15:41:05.067 +05:30 [DBG] Connection id "0HNLR1SBNTCLC" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-05-26 15:41:05.095 +05:30 [DBG] Connection id "0HNLR1SBNTCLC" stopped.
+2026-05-26 16:31:29.593 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-05-26 16:31:29.687 +05:30 [DBG] Hosting starting
+2026-05-26 16:31:29.801 +05:30 [INF] User profile is available. Using 'C:\Users\Manoj\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-26 16:31:29.895 +05:30 [DBG] Reading data from file 'C:\Users\Manoj\AppData\Local\ASP.NET\DataProtection-Keys\key-bcec7ad6-1c08-43c6-a5da-1724d23bc5cb.xml'.
+2026-05-26 16:31:29.903 +05:30 [DBG] Found key {bcec7ad6-1c08-43c6-a5da-1724d23bc5cb}.
+2026-05-26 16:31:29.913 +05:30 [DBG] Considering key {bcec7ad6-1c08-43c6-a5da-1724d23bc5cb} with expiration date 2026-07-19 07:18:26Z as default key.
+2026-05-26 16:31:29.917 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-05-26 16:31:29.920 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-05-26 16:31:29.922 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-05-26 16:31:29.928 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-05-26 16:31:29.930 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-05-26 16:31:29.932 +05:30 [DBG] Using key {bcec7ad6-1c08-43c6-a5da-1724d23bc5cb} as the default key.
+2026-05-26 16:31:29.933 +05:30 [DBG] Key ring with default key {bcec7ad6-1c08-43c6-a5da-1724d23bc5cb} was loaded during application startup.
+2026-05-26 16:31:29.938 +05:30 [DBG] Middleware loaded
+2026-05-26 16:31:29.940 +05:30 [DBG] Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (16545 B).
+2026-05-26 16:31:29.942 +05:30 [DBG] Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+2026-05-26 16:31:30.022 +05:30 [DBG] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+2026-05-26 16:31:30.325 +05:30 [INF] Now listening on: https://localhost:7265
+2026-05-26 16:31:30.327 +05:30 [INF] Now listening on: http://localhost:5120
+2026-05-26 16:31:30.327 +05:30 [DBG] Loaded hosting startup assembly EnterpriseManagementSystem.API
+2026-05-26 16:31:30.328 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-05-26 16:31:30.450 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-05-26 16:31:30.452 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-05-26 16:31:30.520 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-26 16:31:30.549 +05:30 [DBG] Connection id "0HNLR2OI4DNPB" received FIN.
+2026-05-26 16:31:30.841 +05:30 [DBG] Connection id "0HNLR2OI4DNPC" accepted.
+2026-05-26 16:31:30.859 +05:30 [INF] Hosting environment: Development
+2026-05-26 16:31:30.964 +05:30 [INF] Content root path: C:\Users\Manoj\source\repos\EnterpriseManagementSystem\EnterpriseManagementSystem.API
+2026-05-26 16:31:30.926 +05:30 [DBG] Connection id "0HNLR2OI4DNPC" started.
+2026-05-26 16:31:30.889 +05:30 [DBG] Connection id "0HNLR2OI4DNPB" accepted.
+2026-05-26 16:31:30.997 +05:30 [DBG] Hosting started
+2026-05-26 16:31:31.034 +05:30 [DBG] Connection id "0HNLR2OI4DNPB" started.
+2026-05-26 16:31:31.127 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-05-26 16:31:31.454 +05:30 [DBG] Connection 0HNLR2OI4DNPC established using the following protocol: "Tls13"
+2026-05-26 16:31:31.491 +05:30 [DBG] Connection id "0HNLR2OI4DNPB" stopped.
+2026-05-26 16:31:31.581 +05:30 [DBG] Connection id "0HNLR2OI4DNPB" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-05-26 16:31:31.762 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7265/swagger/index.html - null null
+2026-05-26 16:31:32.475 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-05-26 16:31:32.608 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-05-26 16:31:32.718 +05:30 [DBG] Request did not match any endpoints
+2026-05-26 16:31:33.151 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-05-26 16:31:33.192 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2026-05-26 16:31:33.282 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 547.7029 ms
+2026-05-26 16:31:33.294 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2026-05-26 16:31:33.299 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7265/_vs/browserLink - null null
+2026-05-26 16:31:33.299 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7265/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-26 16:31:33.300 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2026-05-26 16:31:33.349 +05:30 [DBG] Script injected: /_framework/aspnetcore-browser-refresh.js
+2026-05-26 16:31:33.365 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7265/swagger/index.html - 200 null text/html;charset=utf-8 1626.9052ms
+2026-05-26 16:31:33.367 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7265/_framework/aspnetcore-browser-refresh.js - 200 16545 application/javascript; charset=utf-8 68.0859ms
+2026-05-26 16:31:33.467 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7265/_vs/browserLink - 200 null text/javascript; charset=UTF-8 168.269ms
+2026-05-26 16:31:33.564 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7265/swagger/v1/swagger.json - null null
+2026-05-26 16:31:33.572 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-05-26 16:31:33.575 +05:30 [DBG] Request did not match any endpoints
+2026-05-26 16:31:33.620 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 43.4101 ms
+2026-05-26 16:31:33.636 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7265/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 71.6287ms
+2026-05-26 16:32:22.188 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7265/api/File - multipart/form-data; boundary=----WebKitFormBoundaryohUjGP0aSoP4ISjd 17677
+2026-05-26 16:32:22.222 +05:30 [DBG] 1 candidate(s) found for the request path '/api/File'
+2026-05-26 16:32:22.237 +05:30 [DBG] Endpoint 'EnterpriseManagementSystem.API.Controllers.FileController.UploadImages (EnterpriseManagementSystem.API)' with route pattern 'api/File' is valid for the request path '/api/File'
+2026-05-26 16:32:22.244 +05:30 [DBG] Request matched endpoint 'EnterpriseManagementSystem.API.Controllers.FileController.UploadImages (EnterpriseManagementSystem.API)'
+2026-05-26 16:32:22.257 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-05-26 16:32:22.278 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-05-26 16:32:22.283 +05:30 [DBG] The request has an origin header: 'https://localhost:7265'.
+2026-05-26 16:32:22.289 +05:30 [INF] CORS policy execution failed.
+2026-05-26 16:32:22.291 +05:30 [INF] Request origin https://localhost:7265 does not have permission to access the resource.
+2026-05-26 16:32:22.513 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-05-26 16:32:22.522 +05:30 [INF] Executing endpoint 'EnterpriseManagementSystem.API.Controllers.FileController.UploadImages (EnterpriseManagementSystem.API)'
+2026-05-26 16:32:22.620 +05:30 [INF] Route matched with {action = "UploadImages", controller = "File"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UploadImages(Microsoft.AspNetCore.Http.IFormFile) on controller EnterpriseManagementSystem.API.Controllers.FileController (EnterpriseManagementSystem.API).
+2026-05-26 16:32:22.629 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-05-26 16:32:22.635 +05:30 [DBG] Execution plan of resource filters (in the following order): ["Microsoft.AspNetCore.Mvc.ConsumesAttribute"]
+2026-05-26 16:32:22.638 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-05-26 16:32:22.644 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-05-26 16:32:22.648 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-05-26 16:32:22.659 +05:30 [DBG] Executing controller factory for controller EnterpriseManagementSystem.API.Controllers.FileController (EnterpriseManagementSystem.API)
+2026-05-26 16:32:22.664 +05:30 [DBG] Executed controller factory for controller EnterpriseManagementSystem.API.Controllers.FileController (EnterpriseManagementSystem.API)
+2026-05-26 16:32:22.711 +05:30 [DBG] Connection id "0HNLR2OI4DNPC", Request id "0HNLR2OI4DNPC:00000009": started reading request body.
+2026-05-26 16:32:22.715 +05:30 [DBG] Connection id "0HNLR2OI4DNPC", Request id "0HNLR2OI4DNPC:00000009": done reading request body.
+2026-05-26 16:32:22.740 +05:30 [DBG] Attempting to bind parameter 'file' of type 'Microsoft.AspNetCore.Http.IFormFile' ...
+2026-05-26 16:32:22.751 +05:30 [DBG] Attempting to bind parameter 'file' of type 'Microsoft.AspNetCore.Http.IFormFile' using the name 'file' in request data ...
+2026-05-26 16:32:22.760 +05:30 [DBG] Done attempting to bind parameter 'file' of type 'Microsoft.AspNetCore.Http.IFormFile'.
+2026-05-26 16:32:22.764 +05:30 [DBG] Done attempting to bind parameter 'file' of type 'Microsoft.AspNetCore.Http.IFormFile'.
+2026-05-26 16:32:22.766 +05:30 [DBG] Attempting to validate the bound parameter 'file' of type 'Microsoft.AspNetCore.Http.IFormFile' ...
+2026-05-26 16:32:22.783 +05:30 [DBG] Done attempting to validate the bound parameter 'file' of type 'Microsoft.AspNetCore.Http.IFormFile'.
+2026-05-26 16:32:22.827 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-05-26 16:32:22.835 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-05-26 16:32:22.839 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-05-26 16:32:22.841 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-05-26 16:32:22.843 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-05-26 16:32:22.848 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-05-26 16:32:22.885 +05:30 [INF] Executed action EnterpriseManagementSystem.API.Controllers.FileController.UploadImages (EnterpriseManagementSystem.API) in 224.7074ms
+2026-05-26 16:32:22.893 +05:30 [INF] Executed endpoint 'EnterpriseManagementSystem.API.Controllers.FileController.UploadImages (EnterpriseManagementSystem.API)'
+2026-05-26 16:32:22.899 +05:30 [INF] HTTP POST /api/File responded 200 in 646.5980 ms
+2026-05-26 16:32:22.905 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7265/api/File - 200 null application/json; charset=utf-8 717.25ms
+2026-05-26 16:34:21.992 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7265/api/File/DownloadImage/Screenshot 2024-12-30 181551.png - null null
+2026-05-26 16:34:21.998 +05:30 [DBG] 1 candidate(s) found for the request path '/api/File/DownloadImage/Screenshot 2024-12-30 181551.png'
+2026-05-26 16:34:22.000 +05:30 [DBG] Endpoint 'EnterpriseManagementSystem.API.Controllers.FileController.DownloadImage (EnterpriseManagementSystem.API)' with route pattern 'api/File/DownloadImage/{fileName}' is valid for the request path '/api/File/DownloadImage/Screenshot 2024-12-30 181551.png'
+2026-05-26 16:34:22.004 +05:30 [DBG] Request matched endpoint 'EnterpriseManagementSystem.API.Controllers.FileController.DownloadImage (EnterpriseManagementSystem.API)'
+2026-05-26 16:34:22.007 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-05-26 16:34:22.010 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-05-26 16:34:22.015 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-05-26 16:34:22.061 +05:30 [INF] Executing endpoint 'EnterpriseManagementSystem.API.Controllers.FileController.DownloadImage (EnterpriseManagementSystem.API)'
+2026-05-26 16:34:22.071 +05:30 [INF] Route matched with {action = "DownloadImage", controller = "File"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult DownloadImage(System.String) on controller EnterpriseManagementSystem.API.Controllers.FileController (EnterpriseManagementSystem.API).
+2026-05-26 16:34:22.087 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-05-26 16:34:22.094 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-05-26 16:34:22.097 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-05-26 16:34:22.102 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-05-26 16:34:22.107 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-05-26 16:34:22.112 +05:30 [DBG] Executing controller factory for controller EnterpriseManagementSystem.API.Controllers.FileController (EnterpriseManagementSystem.API)
+2026-05-26 16:34:22.117 +05:30 [DBG] Executed controller factory for controller EnterpriseManagementSystem.API.Controllers.FileController (EnterpriseManagementSystem.API)
+2026-05-26 16:34:22.122 +05:30 [DBG] Attempting to bind parameter 'fileName' of type 'System.String' ...
+2026-05-26 16:34:22.128 +05:30 [DBG] Attempting to bind parameter 'fileName' of type 'System.String' using the name 'fileName' in request data ...
+2026-05-26 16:34:22.136 +05:30 [DBG] Done attempting to bind parameter 'fileName' of type 'System.String'.
+2026-05-26 16:34:22.141 +05:30 [DBG] Done attempting to bind parameter 'fileName' of type 'System.String'.
+2026-05-26 16:34:22.147 +05:30 [DBG] Attempting to validate the bound parameter 'fileName' of type 'System.String' ...
+2026-05-26 16:34:22.155 +05:30 [DBG] Done attempting to validate the bound parameter 'fileName' of type 'System.String'.
+2026-05-26 16:34:22.165 +05:30 [INF] Executing FileContentResult, sending file with download name 'Screenshot 2024-12-30 181551.png' ...
+2026-05-26 16:34:22.178 +05:30 [DBG] The file result has not been enabled for processing range requests. To enable it, set the EnableRangeProcessing property on the result to 'true'.
+2026-05-26 16:34:22.198 +05:30 [INF] Executed action EnterpriseManagementSystem.API.Controllers.FileController.DownloadImage (EnterpriseManagementSystem.API) in 86.3398ms
+2026-05-26 16:34:22.202 +05:30 [INF] Executed endpoint 'EnterpriseManagementSystem.API.Controllers.FileController.DownloadImage (EnterpriseManagementSystem.API)'
+2026-05-26 16:34:22.206 +05:30 [INF] HTTP GET /api/File/DownloadImage/Screenshot 2024-12-30 181551.png responded 200 in 198.7061 ms
+2026-05-26 16:34:22.214 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7265/api/File/DownloadImage/Screenshot 2024-12-30 181551.png - 200 17472 image/jpeg 233.4928ms
+2026-05-26 19:01:19.103 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-05-26 19:01:19.203 +05:30 [DBG] Hosting starting
+2026-05-26 19:01:19.236 +05:30 [INF] User profile is available. Using 'C:\Users\Manoj\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-26 19:01:19.247 +05:30 [DBG] Reading data from file 'C:\Users\Manoj\AppData\Local\ASP.NET\DataProtection-Keys\key-bcec7ad6-1c08-43c6-a5da-1724d23bc5cb.xml'.
+2026-05-26 19:01:19.258 +05:30 [DBG] Found key {bcec7ad6-1c08-43c6-a5da-1724d23bc5cb}.
+2026-05-26 19:01:19.266 +05:30 [DBG] Considering key {bcec7ad6-1c08-43c6-a5da-1724d23bc5cb} with expiration date 2026-07-19 07:18:26Z as default key.
+2026-05-26 19:01:19.270 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-05-26 19:01:19.273 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-05-26 19:01:19.276 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-05-26 19:01:19.281 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-05-26 19:01:19.285 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-05-26 19:01:19.287 +05:30 [DBG] Using key {bcec7ad6-1c08-43c6-a5da-1724d23bc5cb} as the default key.
+2026-05-26 19:01:19.289 +05:30 [DBG] Key ring with default key {bcec7ad6-1c08-43c6-a5da-1724d23bc5cb} was loaded during application startup.
+2026-05-26 19:01:19.296 +05:30 [DBG] Middleware loaded
+2026-05-26 19:01:19.299 +05:30 [DBG] Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (16545 B).
+2026-05-26 19:01:19.301 +05:30 [DBG] Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+2026-05-26 19:01:19.386 +05:30 [DBG] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+2026-05-26 19:01:19.478 +05:30 [INF] Now listening on: https://localhost:7265
+2026-05-26 19:01:19.479 +05:30 [INF] Now listening on: http://localhost:5120
+2026-05-26 19:01:19.480 +05:30 [DBG] Loaded hosting startup assembly EnterpriseManagementSystem.API
+2026-05-26 19:01:19.481 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-05-26 19:01:19.481 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-05-26 19:01:19.482 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-05-26 19:01:19.542 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-26 19:01:19.544 +05:30 [INF] Hosting environment: Development
+2026-05-26 19:01:19.545 +05:30 [INF] Content root path: C:\Users\Manoj\source\repos\EnterpriseManagementSystem\EnterpriseManagementSystem.API
+2026-05-26 19:01:19.549 +05:30 [DBG] Hosting started
+2026-05-26 19:01:19.697 +05:30 [DBG] Connection id "0HNLR5C93K5E1" accepted.
+2026-05-26 19:01:19.698 +05:30 [DBG] Connection id "0HNLR5C93K5E2" accepted.
+2026-05-26 19:01:19.707 +05:30 [DBG] Connection id "0HNLR5C93K5E2" received FIN.
+2026-05-26 19:01:19.708 +05:30 [DBG] Connection id "0HNLR5C93K5E1" started.
+2026-05-26 19:01:19.707 +05:30 [DBG] Connection id "0HNLR5C93K5E1" received FIN.
+2026-05-26 19:01:19.709 +05:30 [DBG] Connection id "0HNLR5C93K5E2" started.
+2026-05-26 19:01:19.728 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-05-26 19:01:19.728 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-05-26 19:01:19.803 +05:30 [DBG] Connection id "0HNLR5C93K5E2" stopped.
+2026-05-26 19:01:19.820 +05:30 [DBG] Connection id "0HNLR5C93K5E1" stopped.
+2026-05-26 19:01:19.828 +05:30 [DBG] Connection id "0HNLR5C93K5E2" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-05-26 19:01:19.837 +05:30 [DBG] Connection id "0HNLR5C93K5E1" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-05-26 19:01:19.920 +05:30 [DBG] Connection id "0HNLR5C93K5E3" accepted.
+2026-05-26 19:01:19.969 +05:30 [DBG] Connection id "0HNLR5C93K5E3" started.
+2026-05-26 19:01:20.178 +05:30 [DBG] Connection 0HNLR5C93K5E3 established using the following protocol: "Tls13"
+2026-05-26 19:01:20.431 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7265/swagger/index.html - null null
+2026-05-26 19:01:21.269 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-05-26 19:01:21.344 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-05-26 19:01:21.388 +05:30 [DBG] Request did not match any endpoints
+2026-05-26 19:01:21.608 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-05-26 19:01:21.617 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2026-05-26 19:01:21.697 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 280.9343 ms
+2026-05-26 19:01:21.706 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7265/_vs/browserLink - null null
+2026-05-26 19:01:21.706 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7265/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-26 19:01:21.715 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2026-05-26 19:01:21.802 +05:30 [DBG] Script injected: /_framework/aspnetcore-browser-refresh.js
+2026-05-26 19:01:21.809 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2026-05-26 19:01:21.842 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7265/_framework/aspnetcore-browser-refresh.js - 200 16545 application/javascript; charset=utf-8 131.2184ms
+2026-05-26 19:01:21.889 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7265/swagger/index.html - 200 null text/html;charset=utf-8 1519.111ms
+2026-05-26 19:01:21.897 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7265/_vs/browserLink - 200 null text/javascript; charset=UTF-8 190.9254ms
+2026-05-26 19:01:22.050 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7265/swagger/v1/swagger.json - null null
+2026-05-26 19:01:22.061 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-05-26 19:01:22.065 +05:30 [DBG] Request did not match any endpoints
+2026-05-26 19:01:22.105 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 36.6101 ms
+2026-05-26 19:01:22.116 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7265/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 67.0338ms
